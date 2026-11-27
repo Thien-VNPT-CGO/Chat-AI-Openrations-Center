@@ -1,0 +1,1 @@
+{"dependencies":{},"description":"Thiên AI - Operations Center: web chat AI thật qua API do admin cấu hình, giới hạn lượt và bán điểm uy tín qua MoMo.","engines":{"node":">=18"},"main":"server.js","name":"thien-ai-operations-center","scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}
